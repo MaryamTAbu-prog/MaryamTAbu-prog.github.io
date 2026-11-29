@@ -130,6 +130,16 @@ nav ul a{text-decoration:none;color:var(--soft)}nav ul a:hover{color:var(--apr)}
 .mail{margin-top:20px;color:var(--soft);font-size:14px}
 footer{text-align:center;padding:26px;color:var(--soft);font-size:13px;border-top:1px solid var(--line)}
 
+.va{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.6fr);gap:20px;margin-top:36px;align-items:start}
+.va figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px;display:flex;flex-direction:column;gap:10px}
+.va img{width:100%;height:auto;display:block;border-radius:10px}
+.va figcaption{font-size:14px;color:var(--soft);padding:0 4px 4px}
+.va .desk{display:grid;gap:20px}
+.va .wide{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.vatasks{columns:2;gap:36px;margin:20px 0 0;padding-left:18px;color:var(--soft);font-size:15px;max-width:900px}
+.vatasks li{margin-bottom:8px;break-inside:avoid}
+@media(max-width:900px){.va{grid-template-columns:repeat(2,minmax(0,1fr))}.va .desk{grid-column:1/-1}.va .wide{grid-template-columns:1fr}.vatasks{columns:1}}
+
 @media(max-width:900px){
  .hero .wrap,.about{grid-template-columns:1fr;gap:56px}
  .arch{max-width:320px}
@@ -152,7 +162,7 @@ footer{text-align:center;padding:26px;color:var(--soft);font-size:13px;border-to
 
 <nav><div class="wrap">
  <a class="logo" href="#top">Maryam Abubakar</a>
- <ul><li><a href="#work">Work</a></li><li class="hide"><a href="#certificates">Certificates</a></li><li class="hide"><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul>
+ <ul><li><a href="#work">Work</a></li><li class="hide"><a href="#certificates">Certificates</a></li><li class="hide"><a href="#experience">Experience</a></li><li class="hide"><a href="#va">VA work</a></li><li><a href="#contact">Contact</a></li></ul>
 </div></nav>
 
 <header class="hero band" id="top"><div class="wrap">
@@ -416,9 +426,36 @@ footer{text-align:center;padding:26px;color:var(--soft);font-size:13px;border-to
    <p>Delivered three projects in four weeks (Cases 1, 2 and 5), each with SQL or Python, a Power BI dashboard and a written report.</p></li>
   <li><b>Data Analytics Intern, Decode Labs</b> <span class="when">· 22 Oct to 22 Nov 2026 · remote</span>
    <p>Analysed 1,200 e-commerce orders in Excel and SQL Server and presented recommendations on sales, retention and operations (Case 6).</p></li>
+  <li><b>Virtual Assistant (part-time), Hottis Glam</b> <span class="when">· over 1 year · remote</span>
+   <p>Supported the owner of a family-run herbs store with customer orders, email, scheduling, Excel records and social media. See <a class="link" href="#va">VA work</a>.</p></li>
   <li><b>B.Sc. Computer Science, National Open University of Nigeria</b> <span class="when">· in progress</span></li>
   <li><b>Data Analytics Training, TS Academy</b> <span class="when">· Aug to Oct 2026</span></li>
  </ul>
+</div></section>
+
+<section class="band" id="va"><div class="wrap">
+ <h2>Virtual assistant: Hottis Glam</h2>
+ <p class="lead">Part-time and remote for over a year, supporting the owner of a family-run store selling herbs and natural products, so she could focus on suppliers and growth.</p>
+ <ul class="vatasks">
+  <li>Answered customer enquiries on WhatsApp and Instagram, confirmed orders and payments, and arranged deliveries</li>
+  <li>Managed the business inbox with labels and flagged anything that needed the owner</li>
+  <li>Kept the weekly calendar of deliveries, supplier calls and admin tasks</li>
+  <li>Tracked orders, payments and stock in Excel with formulas and conditional formatting</li>
+  <li>Planned and scheduled social media posts</li>
+  <li>Sent the owner a clear end-of-day report every day</li>
+ </ul>
+ <div class="va">
+  <figure><img src="images/hottis-glam/1_whatsapp_customer_order.png" alt="WhatsApp chat taking a customer order from enquiry to delivery" loading="lazy"><figcaption>Example: customer order on WhatsApp, from enquiry to delivery</figcaption></figure>
+  <figure><img src="images/hottis-glam/2_whatsapp_daily_report.png" alt="WhatsApp end-of-day report to the business owner" loading="lazy"><figcaption>Example: daily end-of-day report to the owner</figcaption></figure>
+  <div class="desk">
+   <figure><img src="images/hottis-glam/5_orders_spreadsheet.png" alt="Excel orders and payments tracker" loading="lazy"><figcaption>Example: orders and payments tracker in Excel with live totals</figcaption></figure>
+   <figure><img src="images/hottis-glam/3_email_inbox.png" alt="Email inbox organised with labels" loading="lazy"><figcaption>Example: inbox organised with labels and priority flags</figcaption></figure>
+  </div>
+  <div class="wide">
+   <figure><img src="images/hottis-glam/4_calendar.png" alt="Weekly calendar of deliveries, calls and admin tasks" loading="lazy"><figcaption>Example: weekly schedule of deliveries, calls and admin tasks</figcaption></figure>
+   <figure><img src="images/hottis-glam/6_social_media_planner.png" alt="Weekly social media content planner" loading="lazy"><figcaption>Example: weekly social media plan for Instagram, Facebook and WhatsApp Status</figcaption></figure>
+  </div>
+ </div>
 </div></section>
 
 <section class="band contact" id="contact"><div class="wrap">
